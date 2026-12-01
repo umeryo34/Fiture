@@ -11,6 +11,7 @@ enum HealthSourceCategory: String, CaseIterable, Identifiable {
     case calorieTarget = "1日のカロリー目標"
     case exercise = "運動時間の目安"
     case healthData = "消費カロリーの表示"
+    case foodData = "食品のカロリー・PFC"
 
     var id: String { rawValue }
 }
@@ -108,6 +109,14 @@ enum HealthInformationSources {
             summary: "Home画面の消費カロリーは、ヘルスアプリの「アクティブエネルギー」（その日の合計）を読み取って表示しています。",
             url: URL(string: "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/1615771-activeenergyburned")!,
             usedInApp: "Homeタブの消費カロリー表示"
+        ),
+        HealthInformationSource(
+            id: "food-composition",
+            category: .foodData,
+            title: "日本食品標準成分表（八訂）増補2023年から引用",
+            summary: "「定番から選ぶ」のカロリーとPFC（たんぱく質・脂質・炭水化物）は、文部科学省の日本食品標準成分表の可食部100gあたりの値に、一般的な1人前の量を掛けて計算しています。量は目安です。",
+            url: URL(string: "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html")!,
+            usedInApp: "ごはんの記録の「定番から選ぶ」"
         )
     ]
 

@@ -1,0 +1,1113 @@
+{
+  "version": 1,
+  "source": "日本食品標準成分表（八訂）増補2023年から引用",
+  "sourceURL": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html",
+  "note": "量は一般的な1人前の目安です。成分表の可食部100gあたりの値から計算しています。",
+  "categories": [
+    {
+      "id": "staple",
+      "name": "主食",
+      "emoji": "🍚",
+      "foods": [
+        {
+          "id": "rice",
+          "name": "ごはん",
+          "reading": "ごはん",
+          "portion": "茶碗1杯 150g",
+          "calories": 234,
+          "protein": 3.8,
+          "fat": 0.5,
+          "carbs": 55.6,
+          "foodCodes": [
+            "01088"
+          ]
+        },
+        {
+          "id": "rice-large",
+          "name": "ごはん（大盛り）",
+          "reading": "ごはん おおもり",
+          "portion": "250g",
+          "calories": 390,
+          "protein": 6.2,
+          "fat": 0.8,
+          "carbs": 92.8,
+          "foodCodes": [
+            "01088"
+          ]
+        },
+        {
+          "id": "brown-rice",
+          "name": "玄米ごはん",
+          "reading": "げんまいごはん",
+          "portion": "茶碗1杯 150g",
+          "calories": 228,
+          "protein": 4.2,
+          "fat": 1.5,
+          "carbs": 53.4,
+          "foodCodes": [
+            "01085"
+          ]
+        },
+        {
+          "id": "onigiri",
+          "name": "おにぎり（塩むすび）",
+          "reading": "おにぎり しおむすび",
+          "portion": "1個 100g",
+          "calories": 170,
+          "protein": 2.7,
+          "fat": 0.3,
+          "carbs": 39.4,
+          "foodCodes": [
+            "01111"
+          ]
+        },
+        {
+          "id": "bread",
+          "name": "食パン",
+          "reading": "しょくぱん",
+          "portion": "6枚切り1枚 60g",
+          "calories": 149,
+          "protein": 5.3,
+          "fat": 2.5,
+          "carbs": 27.8,
+          "foodCodes": [
+            "01026"
+          ]
+        },
+        {
+          "id": "roll",
+          "name": "ロールパン",
+          "reading": "ろーるぱん",
+          "portion": "1個 30g",
+          "calories": 93,
+          "protein": 3.0,
+          "fat": 2.7,
+          "carbs": 14.6,
+          "foodCodes": [
+            "01034"
+          ]
+        },
+        {
+          "id": "croissant",
+          "name": "クロワッサン",
+          "reading": "くろわっさん",
+          "portion": "1個 40g",
+          "calories": 162,
+          "protein": 2.6,
+          "fat": 8.2,
+          "carbs": 20.6,
+          "foodCodes": [
+            "01209"
+          ]
+        },
+        {
+          "id": "bagel",
+          "name": "ベーグル",
+          "reading": "べーぐる",
+          "portion": "1個 90g",
+          "calories": 243,
+          "protein": 8.6,
+          "fat": 1.8,
+          "carbs": 49.1,
+          "foodCodes": [
+            "01148"
+          ]
+        },
+        {
+          "id": "udon",
+          "name": "うどん（ゆで）",
+          "reading": "うどん",
+          "portion": "1玉 230g",
+          "calories": 218,
+          "protein": 6.0,
+          "fat": 0.9,
+          "carbs": 49.7,
+          "foodCodes": [
+            "01039"
+          ]
+        },
+        {
+          "id": "soba",
+          "name": "そば（ゆで）",
+          "reading": "そば",
+          "portion": "1玉 170g",
+          "calories": 221,
+          "protein": 8.2,
+          "fat": 1.7,
+          "carbs": 44.2,
+          "foodCodes": [
+            "01128"
+          ]
+        },
+        {
+          "id": "pasta",
+          "name": "スパゲッティ（ゆで）",
+          "reading": "すぱげってぃ ぱすた",
+          "portion": "1人前 250g",
+          "calories": 375,
+          "protein": 14.5,
+          "fat": 2.2,
+          "carbs": 80.5,
+          "foodCodes": [
+            "01064"
+          ]
+        },
+        {
+          "id": "oatmeal",
+          "name": "オートミール",
+          "reading": "おーとみーる",
+          "portion": "30g",
+          "calories": 105,
+          "protein": 4.1,
+          "fat": 1.7,
+          "carbs": 20.7,
+          "foodCodes": [
+            "01004"
+          ]
+        },
+        {
+          "id": "cornflakes",
+          "name": "コーンフレーク",
+          "reading": "こーんふれーく",
+          "portion": "40g",
+          "calories": 152,
+          "protein": 3.1,
+          "fat": 0.7,
+          "carbs": 33.4,
+          "foodCodes": [
+            "01137"
+          ]
+        },
+        {
+          "id": "mochi",
+          "name": "もち",
+          "reading": "もち",
+          "portion": "1個 50g",
+          "calories": 112,
+          "protein": 2.0,
+          "fat": 0.3,
+          "carbs": 25.4,
+          "foodCodes": [
+            "01117"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dish",
+      "name": "ごはんもの・麺",
+      "emoji": "🍛",
+      "foods": [
+        {
+          "id": "curry-rice",
+          "name": "カレーライス",
+          "reading": "かれーらいす",
+          "portion": "ごはん250g＋ポークカレー200g",
+          "calories": 622,
+          "protein": 11.8,
+          "fat": 17.9,
+          "carbs": 108.2,
+          "foodCodes": [
+            "01088",
+            "18041"
+          ]
+        },
+        {
+          "id": "oyakodon",
+          "name": "親子丼",
+          "reading": "おやこどん",
+          "portion": "ごはん250g＋具200g",
+          "calories": 592,
+          "protein": 23.1,
+          "fat": 11.2,
+          "carbs": 104.0,
+          "foodCodes": [
+            "01088",
+            "18030"
+          ]
+        },
+        {
+          "id": "fried-rice",
+          "name": "チャーハン",
+          "reading": "ちゃーはん",
+          "portion": "1人前 250g",
+          "calories": 515,
+          "protein": 12.5,
+          "fat": 13.0,
+          "carbs": 83.2,
+          "foodCodes": [
+            "18057"
+          ]
+        },
+        {
+          "id": "meat-sauce",
+          "name": "ミートソーススパゲッティ",
+          "reading": "みーとそーす すぱげってぃ ぱすた",
+          "portion": "めん250g＋ソース150g",
+          "calories": 519,
+          "protein": 20.2,
+          "fat": 9.8,
+          "carbs": 95.7,
+          "foodCodes": [
+            "01064",
+            "17033"
+          ]
+        },
+        {
+          "id": "okonomiyaki",
+          "name": "お好み焼き",
+          "reading": "おこのみやき",
+          "portion": "1枚 250g",
+          "calories": 340,
+          "protein": 13.0,
+          "fat": 16.2,
+          "carbs": 38.0,
+          "foodCodes": [
+            "18053"
+          ]
+        },
+        {
+          "id": "gratin",
+          "name": "えびグラタン",
+          "reading": "えびぐらたん",
+          "portion": "1人前 250g",
+          "calories": 320,
+          "protein": 13.8,
+          "fat": 17.2,
+          "carbs": 30.2,
+          "foodCodes": [
+            "18003"
+          ]
+        },
+        {
+          "id": "cup-noodle",
+          "name": "カップめん（しょうゆ味）",
+          "reading": "かっぷめん かっぷらーめん",
+          "portion": "1個 めん・スープ込み 78g",
+          "calories": 325,
+          "protein": 7.8,
+          "fat": 14.9,
+          "carbs": 42.6,
+          "foodCodes": [
+            "01191"
+          ]
+        },
+        {
+          "id": "instant-noodle",
+          "name": "袋めん（油揚げ）",
+          "reading": "ふくろめん いんすたんとらーめん",
+          "portion": "1袋 スープ込み 100g",
+          "calories": 439,
+          "protein": 10.1,
+          "fat": 19.1,
+          "carbs": 61.4,
+          "foodCodes": [
+            "01057"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protein",
+      "name": "肉・魚・卵・大豆",
+      "emoji": "🍗",
+      "foods": [
+        {
+          "id": "chicken-breast",
+          "name": "鶏むね肉（皮なし・焼き）",
+          "reading": "とりむねにく",
+          "portion": "100g",
+          "calories": 177,
+          "protein": 38.8,
+          "fat": 3.3,
+          "carbs": 0.1,
+          "foodCodes": [
+            "11288"
+          ]
+        },
+        {
+          "id": "sasami",
+          "name": "ささみ（ゆで）",
+          "reading": "ささみ",
+          "portion": "1本 50g",
+          "calories": 60,
+          "protein": 14.8,
+          "fat": 0.5,
+          "carbs": 0.0,
+          "foodCodes": [
+            "11229"
+          ]
+        },
+        {
+          "id": "chicken-thigh",
+          "name": "鶏もも肉（皮つき・生）",
+          "reading": "とりももにく",
+          "portion": "100g",
+          "calories": 190,
+          "protein": 16.6,
+          "fat": 14.2,
+          "carbs": 0.0,
+          "foodCodes": [
+            "11221"
+          ]
+        },
+        {
+          "id": "pork-loin",
+          "name": "豚ロース（生）",
+          "reading": "ぶたろーす",
+          "portion": "100g",
+          "calories": 248,
+          "protein": 19.3,
+          "fat": 19.2,
+          "carbs": 0.2,
+          "foodCodes": [
+            "11123"
+          ]
+        },
+        {
+          "id": "salmon",
+          "name": "鮭（焼き）",
+          "reading": "さけ しゃけ",
+          "portion": "1切れ 80g",
+          "calories": 128,
+          "protein": 23.3,
+          "fat": 4.1,
+          "carbs": 0.1,
+          "foodCodes": [
+            "10136"
+          ]
+        },
+        {
+          "id": "mackerel",
+          "name": "さば（焼き）",
+          "reading": "さば",
+          "portion": "1切れ 80g",
+          "calories": 211,
+          "protein": 20.2,
+          "fat": 17.9,
+          "carbs": 0.3,
+          "foodCodes": [
+            "10156"
+          ]
+        },
+        {
+          "id": "tuna-sashimi",
+          "name": "まぐろ赤身（刺身）",
+          "reading": "まぐろ さしみ",
+          "portion": "5切れ 60g",
+          "calories": 69,
+          "protein": 15.8,
+          "fat": 0.8,
+          "carbs": 0.1,
+          "foodCodes": [
+            "10253"
+          ]
+        },
+        {
+          "id": "tuna-can-water",
+          "name": "ツナ缶（水煮）",
+          "reading": "つなかん みずに",
+          "portion": "1缶 70g",
+          "calories": 49,
+          "protein": 11.2,
+          "fat": 0.5,
+          "carbs": 0.1,
+          "foodCodes": [
+            "10260"
+          ]
+        },
+        {
+          "id": "tuna-can-oil",
+          "name": "ツナ缶（油漬）",
+          "reading": "つなかん あぶらづけ",
+          "portion": "1缶 70g",
+          "calories": 186,
+          "protein": 12.4,
+          "fat": 15.2,
+          "carbs": 0.1,
+          "foodCodes": [
+            "10263"
+          ]
+        },
+        {
+          "id": "boiled-egg",
+          "name": "ゆで卵",
+          "reading": "ゆでたまご",
+          "portion": "1個 50g",
+          "calories": 67,
+          "protein": 6.2,
+          "fat": 5.2,
+          "carbs": 0.1,
+          "foodCodes": [
+            "12005"
+          ]
+        },
+        {
+          "id": "fried-egg",
+          "name": "目玉焼き",
+          "reading": "めだまやき たまご",
+          "portion": "1個 50g",
+          "calories": 102,
+          "protein": 7.4,
+          "fat": 8.8,
+          "carbs": 0.1,
+          "foodCodes": [
+            "12021"
+          ]
+        },
+        {
+          "id": "natto",
+          "name": "納豆",
+          "reading": "なっとう",
+          "portion": "1パック 45g",
+          "calories": 83,
+          "protein": 7.4,
+          "fat": 4.5,
+          "carbs": 5.4,
+          "foodCodes": [
+            "04046"
+          ]
+        },
+        {
+          "id": "tofu-firm",
+          "name": "木綿豆腐",
+          "reading": "もめんどうふ とうふ",
+          "portion": "1/2丁 150g",
+          "calories": 110,
+          "protein": 10.5,
+          "fat": 7.3,
+          "carbs": 2.2,
+          "foodCodes": [
+            "04032"
+          ]
+        },
+        {
+          "id": "tofu-silken",
+          "name": "絹ごし豆腐",
+          "reading": "きぬごしどうふ とうふ",
+          "portion": "1/2丁 150g",
+          "calories": 84,
+          "protein": 8.0,
+          "fat": 5.2,
+          "carbs": 3.0,
+          "foodCodes": [
+            "04033"
+          ]
+        },
+        {
+          "id": "ham",
+          "name": "ロースハム",
+          "reading": "はむ",
+          "portion": "2枚 20g",
+          "calories": 42,
+          "protein": 3.7,
+          "fat": 2.9,
+          "carbs": 0.4,
+          "foodCodes": [
+            "11176"
+          ]
+        },
+        {
+          "id": "sausage",
+          "name": "ウインナー",
+          "reading": "ういんなー そーせーじ",
+          "portion": "2本 40g",
+          "calories": 128,
+          "protein": 4.6,
+          "fat": 12.2,
+          "carbs": 1.3,
+          "foodCodes": [
+            "11186"
+          ]
+        },
+        {
+          "id": "bacon",
+          "name": "ベーコン",
+          "reading": "べーこん",
+          "portion": "1枚 17g",
+          "calories": 41,
+          "protein": 2.6,
+          "fat": 3.3,
+          "carbs": 0.5,
+          "foodCodes": [
+            "11183"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "name": "おかず",
+      "emoji": "🍳",
+      "foods": [
+        {
+          "id": "karaage",
+          "name": "鶏のから揚げ",
+          "reading": "とりのからあげ からあげ 唐揚げ",
+          "portion": "5個 150g",
+          "calories": 306,
+          "protein": 23.4,
+          "fat": 15.2,
+          "carbs": 24.1,
+          "foodCodes": [
+            "18054"
+          ]
+        },
+        {
+          "id": "tonkatsu",
+          "name": "とんかつ（ロース）",
+          "reading": "とんかつ",
+          "portion": "1枚 120g",
+          "calories": 515,
+          "protein": 26.4,
+          "fat": 43.1,
+          "carbs": 11.8,
+          "foodCodes": [
+            "11276"
+          ]
+        },
+        {
+          "id": "hamburg",
+          "name": "ハンバーグ",
+          "reading": "はんばーぐ",
+          "portion": "1個 150g",
+          "calories": 296,
+          "protein": 20.1,
+          "fat": 18.3,
+          "carbs": 15.0,
+          "foodCodes": [
+            "18050"
+          ]
+        },
+        {
+          "id": "gyoza",
+          "name": "ぎょうざ",
+          "reading": "ぎょうざ",
+          "portion": "6個 150g",
+          "calories": 314,
+          "protein": 10.3,
+          "fat": 16.9,
+          "carbs": 33.5,
+          "foodCodes": [
+            "18002"
+          ]
+        },
+        {
+          "id": "shumai",
+          "name": "しゅうまい",
+          "reading": "しゅうまい",
+          "portion": "4個 80g",
+          "calories": 153,
+          "protein": 7.3,
+          "fat": 7.4,
+          "carbs": 15.6,
+          "foodCodes": [
+            "18012"
+          ]
+        },
+        {
+          "id": "harumaki",
+          "name": "春巻き",
+          "reading": "はるまき",
+          "portion": "1本 50g",
+          "calories": 110,
+          "protein": 3.0,
+          "fat": 9.7,
+          "carbs": 15.1,
+          "foodCodes": [
+            "18056"
+          ]
+        },
+        {
+          "id": "croquette",
+          "name": "ポテトコロッケ",
+          "reading": "ころっけ",
+          "portion": "1個 70g",
+          "calories": 158,
+          "protein": 3.7,
+          "fat": 8.8,
+          "carbs": 17.6,
+          "foodCodes": [
+            "18018"
+          ]
+        },
+        {
+          "id": "ebi-fry",
+          "name": "えびフライ",
+          "reading": "えびふらい",
+          "portion": "2本 60g",
+          "calories": 142,
+          "protein": 9.5,
+          "fat": 7.0,
+          "carbs": 12.3,
+          "foodCodes": [
+            "18020"
+          ]
+        },
+        {
+          "id": "mapo-tofu",
+          "name": "麻婆豆腐",
+          "reading": "まーぼーどうふ",
+          "portion": "1人前 200g",
+          "calories": 208,
+          "protein": 15.6,
+          "fat": 13.6,
+          "carbs": 7.6,
+          "foodCodes": [
+            "18049"
+          ]
+        },
+        {
+          "id": "nikujaga",
+          "name": "肉じゃが",
+          "reading": "にくじゃが",
+          "portion": "1人前 200g",
+          "calories": 156,
+          "protein": 8.6,
+          "fat": 2.6,
+          "carbs": 26.0,
+          "foodCodes": [
+            "18036"
+          ]
+        },
+        {
+          "id": "happosai",
+          "name": "八宝菜",
+          "reading": "はっぽうさい",
+          "portion": "1人前 200g",
+          "calories": 128,
+          "protein": 11.6,
+          "fat": 6.4,
+          "carbs": 7.6,
+          "foodCodes": [
+            "18048"
+          ]
+        },
+        {
+          "id": "subuta",
+          "name": "酢豚",
+          "reading": "すぶた",
+          "portion": "1人前 200g",
+          "calories": 154,
+          "protein": 9.2,
+          "fat": 6.6,
+          "carbs": 15.2,
+          "foodCodes": [
+            "18047"
+          ]
+        },
+        {
+          "id": "chikuzenni",
+          "name": "筑前煮",
+          "reading": "ちくぜんに",
+          "portion": "1人前 150g",
+          "calories": 128,
+          "protein": 6.6,
+          "fat": 5.2,
+          "carbs": 15.3,
+          "foodCodes": [
+            "18035"
+          ]
+        },
+        {
+          "id": "kinpira",
+          "name": "きんぴらごぼう",
+          "reading": "きんぴらごぼう",
+          "portion": "小鉢 60g",
+          "calories": 50,
+          "protein": 0.8,
+          "fat": 2.7,
+          "carbs": 6.8,
+          "foodCodes": [
+            "18033"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant",
+      "name": "野菜・くだもの",
+      "emoji": "🥦",
+      "foods": [
+        {
+          "id": "banana",
+          "name": "バナナ",
+          "reading": "ばなな",
+          "portion": "1本 100g",
+          "calories": 93,
+          "protein": 1.1,
+          "fat": 0.2,
+          "carbs": 22.5,
+          "foodCodes": [
+            "07107"
+          ]
+        },
+        {
+          "id": "apple",
+          "name": "りんご",
+          "reading": "りんご",
+          "portion": "1/2個 120g",
+          "calories": 64,
+          "protein": 0.1,
+          "fat": 0.2,
+          "carbs": 18.6,
+          "foodCodes": [
+            "07148"
+          ]
+        },
+        {
+          "id": "mikan",
+          "name": "みかん",
+          "reading": "みかん",
+          "portion": "1個 80g",
+          "calories": 39,
+          "protein": 0.6,
+          "fat": 0.1,
+          "carbs": 9.6,
+          "foodCodes": [
+            "07027"
+          ]
+        },
+        {
+          "id": "strawberry",
+          "name": "いちご",
+          "reading": "いちご",
+          "portion": "5粒 75g",
+          "calories": 23,
+          "protein": 0.7,
+          "fat": 0.1,
+          "carbs": 6.4,
+          "foodCodes": [
+            "07012"
+          ]
+        },
+        {
+          "id": "kiwi",
+          "name": "キウイ",
+          "reading": "きうい",
+          "portion": "1個 90g",
+          "calories": 46,
+          "protein": 0.9,
+          "fat": 0.2,
+          "carbs": 12.1,
+          "foodCodes": [
+            "07054"
+          ]
+        },
+        {
+          "id": "avocado",
+          "name": "アボカド",
+          "reading": "あぼかど",
+          "portion": "1/2個 70g",
+          "calories": 123,
+          "protein": 1.5,
+          "fat": 12.2,
+          "carbs": 5.5,
+          "foodCodes": [
+            "07006"
+          ]
+        },
+        {
+          "id": "broccoli",
+          "name": "ブロッコリー（ゆで）",
+          "reading": "ぶろっこりー",
+          "portion": "50g",
+          "calories": 15,
+          "protein": 1.9,
+          "fat": 0.2,
+          "carbs": 2.6,
+          "foodCodes": [
+            "06264"
+          ]
+        },
+        {
+          "id": "sweet-potato",
+          "name": "さつまいも（蒸し）",
+          "reading": "さつまいも",
+          "portion": "1/2本 100g",
+          "calories": 131,
+          "protein": 1.2,
+          "fat": 0.2,
+          "carbs": 31.9,
+          "foodCodes": [
+            "02007"
+          ]
+        },
+        {
+          "id": "potato",
+          "name": "じゃがいも（蒸し）",
+          "reading": "じゃがいも",
+          "portion": "1個 100g",
+          "calories": 76,
+          "protein": 1.9,
+          "fat": 0.3,
+          "carbs": 18.1,
+          "foodCodes": [
+            "02018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "name": "乳製品・飲み物",
+      "emoji": "🥛",
+      "foods": [
+        {
+          "id": "milk",
+          "name": "牛乳",
+          "reading": "ぎゅうにゅう みるく",
+          "portion": "コップ1杯 200g",
+          "calories": 122,
+          "protein": 6.6,
+          "fat": 7.6,
+          "carbs": 9.6,
+          "foodCodes": [
+            "13003"
+          ]
+        },
+        {
+          "id": "soy-milk",
+          "name": "豆乳",
+          "reading": "とうにゅう",
+          "portion": "コップ1杯 200g",
+          "calories": 86,
+          "protein": 7.2,
+          "fat": 5.6,
+          "carbs": 4.6,
+          "foodCodes": [
+            "04052"
+          ]
+        },
+        {
+          "id": "yogurt-plain",
+          "name": "ヨーグルト（無糖）",
+          "reading": "よーぐると むとう",
+          "portion": "100g",
+          "calories": 56,
+          "protein": 3.6,
+          "fat": 3.0,
+          "carbs": 4.9,
+          "foodCodes": [
+            "13025"
+          ]
+        },
+        {
+          "id": "yogurt-sweet",
+          "name": "ヨーグルト（加糖）",
+          "reading": "よーぐると かとう",
+          "portion": "1個 100g",
+          "calories": 65,
+          "protein": 4.3,
+          "fat": 0.2,
+          "carbs": 11.9,
+          "foodCodes": [
+            "13026"
+          ]
+        },
+        {
+          "id": "cheese",
+          "name": "プロセスチーズ",
+          "reading": "ちーず",
+          "portion": "1切れ 20g",
+          "calories": 63,
+          "protein": 4.5,
+          "fat": 5.2,
+          "carbs": 0.3,
+          "foodCodes": [
+            "13040"
+          ]
+        },
+        {
+          "id": "orange-juice",
+          "name": "オレンジジュース",
+          "reading": "おれんじじゅーす",
+          "portion": "コップ1杯 200g",
+          "calories": 90,
+          "protein": 1.6,
+          "fat": 0.0,
+          "carbs": 22.0,
+          "foodCodes": [
+            "07042"
+          ]
+        },
+        {
+          "id": "cola",
+          "name": "コーラ",
+          "reading": "こーら",
+          "portion": "1缶 350g",
+          "calories": 161,
+          "protein": 0.3,
+          "fat": 0.0,
+          "carbs": 39.9,
+          "foodCodes": [
+            "16053"
+          ]
+        },
+        {
+          "id": "beer",
+          "name": "ビール",
+          "reading": "びーる",
+          "portion": "1缶 350g",
+          "calories": 136,
+          "protein": 1.1,
+          "fat": 0.0,
+          "carbs": 10.8,
+          "foodCodes": [
+            "16006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweets",
+      "name": "パン・おやつ",
+      "emoji": "🍪",
+      "foods": [
+        {
+          "id": "melon-pan",
+          "name": "メロンパン",
+          "reading": "めろんぱん",
+          "portion": "1個 100g",
+          "calories": 349,
+          "protein": 8.0,
+          "fat": 10.5,
+          "carbs": 59.9,
+          "foodCodes": [
+            "15132"
+          ]
+        },
+        {
+          "id": "anpan",
+          "name": "あんパン",
+          "reading": "あんぱん",
+          "portion": "1個 100g",
+          "calories": 267,
+          "protein": 6.8,
+          "fat": 3.6,
+          "carbs": 53.5,
+          "foodCodes": [
+            "15069"
+          ]
+        },
+        {
+          "id": "cream-pan",
+          "name": "クリームパン",
+          "reading": "くりーむぱん",
+          "portion": "1個 100g",
+          "calories": 286,
+          "protein": 7.9,
+          "fat": 7.4,
+          "carbs": 48.3,
+          "foodCodes": [
+            "15070"
+          ]
+        },
+        {
+          "id": "donut",
+          "name": "ドーナツ",
+          "reading": "どーなつ",
+          "portion": "1個 60g",
+          "calories": 227,
+          "protein": 4.3,
+          "fat": 12.1,
+          "carbs": 26.3,
+          "foodCodes": [
+            "15077"
+          ]
+        },
+        {
+          "id": "shortcake",
+          "name": "いちごのショートケーキ",
+          "reading": "しょーとけーき けーき",
+          "portion": "1個 110g",
+          "calories": 345,
+          "protein": 7.6,
+          "fat": 16.2,
+          "carbs": 47.0,
+          "foodCodes": [
+            "15170"
+          ]
+        },
+        {
+          "id": "pudding",
+          "name": "プリン",
+          "reading": "ぷりん",
+          "portion": "1個 100g",
+          "calories": 116,
+          "protein": 5.7,
+          "fat": 5.5,
+          "carbs": 14.0,
+          "foodCodes": [
+            "15086"
+          ]
+        },
+        {
+          "id": "castella",
+          "name": "カステラ",
+          "reading": "かすてら",
+          "portion": "1切れ 50g",
+          "calories": 156,
+          "protein": 3.5,
+          "fat": 2.5,
+          "carbs": 30.9,
+          "foodCodes": [
+            "15009"
+          ]
+        },
+        {
+          "id": "chocolate",
+          "name": "ミルクチョコレート",
+          "reading": "ちょこれーと",
+          "portion": "1/2枚 25g",
+          "calories": 138,
+          "protein": 1.7,
+          "fat": 8.5,
+          "carbs": 13.9,
+          "foodCodes": [
+            "15116"
+          ]
+        },
+        {
+          "id": "chips",
+          "name": "ポテトチップス",
+          "reading": "ぽてとちっぷす",
+          "portion": "1/2袋 30g",
+          "calories": 162,
+          "protein": 1.4,
+          "fat": 10.6,
+          "carbs": 16.4,
+          "foodCodes": [
+            "15103"
+          ]
+        },
+        {
+          "id": "ice-cream",
+          "name": "アイスクリーム",
+          "reading": "あいすくりーむ あいす",
+          "portion": "1個 100g",
+          "calories": 178,
+          "protein": 3.9,
+          "fat": 8.0,
+          "carbs": 23.2,
+          "foodCodes": [
+            "13043"
+          ]
+        },
+        {
+          "id": "almond",
+          "name": "アーモンド（素焼き）",
+          "reading": "あーもんど なっつ",
+          "portion": "10粒 15g",
+          "calories": 91,
+          "protein": 3.0,
+          "fat": 8.1,
+          "carbs": 3.1,
+          "foodCodes": [
+            "05040"
+          ]
+        }
+      ]
+    }
+  ]
+}

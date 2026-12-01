@@ -24,6 +24,10 @@ struct CaloriesProgressInputView: View {
     @State private var gramsText: [Macro: String] = [:]
     @State private var isSaving = false
     @State private var errorMessage: String?
+    @State private var showingPresets = false
+    /// 定番から選んだときの1人前の値（量の倍率を変えるのに使う）
+    @State private var selectedPreset: FoodPreset?
+    @State private var servings: Double = 1
     @FocusState private var focusedField: Field?
 
     private enum Field: Hashable {
@@ -64,6 +68,9 @@ struct CaloriesProgressInputView: View {
                 .padding(.top, 8)
                 .padding(.bottom, 8)
                 .background(FitureTheme.background)
+            }
+            .sheet(isPresented: $showingPresets) {
+                FoodPresetPickerView(onSelect: apply)
             }
             .navigationTitle("ごはんを記録")
             .navigationBarTitleDisplayMode(.inline)
@@ -120,6 +127,32 @@ struct CaloriesProgressInputView: View {
                 .focused($focusedField, equals: .name)
                 .submitLabel(.next)
                 .onSubmit { focusedField = .calories }
+
+            Button {
+                showingPresets = true
+            } label: {
+                HStack(spacing: 8) {
+                    Text("📖")
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text("定番から選ぶ")
+                            .font(FitureTheme.rounded(15, .heavy))
+                        Text("ごはん・おかず・おやつなど\(presetCount)品")
+                            .font(FitureTheme.rounded(11, .semibold))
+                            .opacity(0.8)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 13, weight: .bold))
+                }
+                .foregroundColor(FitureTheme.leaf)
+                .padding(12)
+                .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(FitureTheme.leaf.opacity(0.12)))
+            }
+            .buttonStyle(.plain)
+
+            if let preset = selectedPreset {
+                servingsPicker(preset)
+            }
 
             let suggestions = suggestionEntries
             if !suggestions.isEmpty {
@@ -186,7 +219,8 @@ struct CaloriesProgressInputView: View {
                 }
             }
 
-            if let estimate = macroCalories, estimate > 0 {
+            // 定番の kcal は成分表の値なので、PFC から計算し直すボタンは出さない
+            if selectedPreset == nil, let estimate = macroCalories, estimate > 0 {
                 Button {
                     caloriesText = NutritionFormat.kcal(estimate)
                 } label: {
@@ -312,7 +346,54 @@ struct CaloriesProgressInputView: View {
         !foodName.trimmingCharacters(in: .whitespaces).isEmpty && (calories ?? 0) > 0
     }
 
+    private var presetCount: Int {
+        FoodPresetCatalog.bundled.categories.reduce(0) { $0 + $1.foods.count }
+    }
+
+    /// 定番の量（×0.5〜×2）
+    private func servingsPicker(_ preset: FoodPreset) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("量（1人前 = \(preset.portion)）")
+                .font(FitureTheme.rounded(12, .bold))
+                .foregroundColor(FitureTheme.subInk)
+            HStack(spacing: 6) {
+                ForEach([0.5, 1, 1.5, 2], id: \.self) { value in
+                    let isSelected = servings == value
+                    Button {
+                        servings = value
+                        fill(preset, servings: value)
+                    } label: {
+                        Text(value == 1 ? "1人前" : "×\(value == 0.5 ? "0.5" : value == 1.5 ? "1.5" : "2")")
+                            .font(FitureTheme.rounded(13, .heavy))
+                            .foregroundColor(isSelected ? .white : FitureTheme.coral)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 8)
+                            .background(Capsule().fill(isSelected ? FitureTheme.coral : FitureTheme.blushLight))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(isSelected ? .isSelected : [])
+                }
+            }
+        }
+    }
+
+    private func apply(_ preset: FoodPreset) {
+        selectedPreset = preset
+        servings = 1
+        foodName = preset.name
+        fill(preset, servings: 1)
+        focusedField = nil
+    }
+
+    private func fill(_ preset: FoodPreset, servings: Double) {
+        caloriesText = NutritionFormat.kcal(preset.calories * servings)
+        gramsText[.protein] = Self.gramsText((preset.protein * servings * 10).rounded() / 10)
+        gramsText[.fat] = Self.gramsText((preset.fat * servings * 10).rounded() / 10)
+        gramsText[.carbs] = Self.gramsText((preset.carbs * servings * 10).rounded() / 10)
+    }
+
     private func select(_ entry: FoodEntry) {
+        selectedPreset = nil
         foodName = entry.foodName
         caloriesText = NutritionFormat.kcal(entry.calories)
         gramsText[.protein] = entry.protein.map(Self.gramsText)
